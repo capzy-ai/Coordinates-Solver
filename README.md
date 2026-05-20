@@ -135,6 +135,30 @@ When the task is ready (`status: "ready"`), `solution` contains:
 |-------|------|-------|
 | `coordinates` | `array` | Array of {x, y} objects — the click points |
 
+### Example
+
+```json
+{
+  "status": "ready",
+  "solution": {
+    "coordinates": [
+      {
+        "x": 142,
+        "y": 87
+      },
+      {
+        "x": 234,
+        "y": 191
+      },
+      {
+        "x": 318,
+        "y": 102
+      }
+    ]
+  }
+}
+```
+
 ### How to use the result
 
 Click each (x, y) coordinate in order on the target site's image. Use your own browser session — Capzy doesn't perform the clicks itself.
