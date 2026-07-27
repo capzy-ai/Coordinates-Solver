@@ -6,16 +6,16 @@
 
 **Send an image + prompt, get back click coordinates. Works on any click-based captcha.**
 
-[![Solve cost](https://img.shields.io/badge/from-%240.001%20%2F%20solve-%23ff5d2a)](https://capzy.ai/pricing)
-[![Speed](https://img.shields.io/badge/avg%20solve-%3C3%20seconds-%2322c55e)](https://capzy.ai/products/coordinates)
+[![Solve cost](https://img.shields.io/badge/from-%240.001%20%2F%20solve-%23ff5d2a)](https://capzy.ai/solvers)
+[![Speed](https://img.shields.io/badge/avg%20solve-%3C3%20seconds-%2322c55e)](https://capzy.ai/solvers/coordinates)
 [![Uptime](https://img.shields.io/badge/uptime-99.9%25-%2322c55e)](https://capzy.ai/status)
 [![License: MIT](https://img.shields.io/badge/license-MIT-%23ff5d2a)](LICENSE)
 
-[Live Demo](https://capzy.ai/products/coordinates/demo) ·
+[Live Demo](https://capzy.ai/solvers/coordinates/demo) ·
 [Get Free $0.10 Credit](https://capzy.ai/auth/register) ·
 [Dashboard](https://capzy.ai/dashboard) ·
 [Full Docs](https://capzy.ai/docs) ·
-[Pricing](https://capzy.ai/pricing)
+[Pricing](https://capzy.ai/solvers)
 
 </div>
 
@@ -182,7 +182,7 @@ Click each (x, y) coordinate in order on the target site's image. Use your own b
 ## Other captcha types
 
 Capzy solves 25+ captcha types. Full catalog at
-[capzy.ai/pricing](https://capzy.ai/pricing). Each type has its own
+[capzy.ai/solvers](https://capzy.ai/solvers). Each type has its own
 solver repo on [github.com/capzy-ai](https://github.com/capzy-ai).
 
 ## License
