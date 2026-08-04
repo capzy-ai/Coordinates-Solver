@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capzy.ai/capzy-logo.svg" alt="Capzy" width="220" />
+<img src="https://capzy.ai/capzy-icon.png" alt="Capzy" width="96" />
 
 # Coordinate-Click Captcha Solver
 
@@ -135,30 +135,6 @@ When the task is ready (`status: "ready"`), `solution` contains:
 |-------|------|-------|
 | `coordinates` | `array` | Array of {x, y} objects — the click points |
 
-### Example
-
-```json
-{
-  "status": "ready",
-  "solution": {
-    "coordinates": [
-      {
-        "x": 142,
-        "y": 87
-      },
-      {
-        "x": 234,
-        "y": 191
-      },
-      {
-        "x": 318,
-        "y": 102
-      }
-    ]
-  }
-}
-```
-
 ### How to use the result
 
 Click each (x, y) coordinate in order on the target site's image. Use your own browser session — Capzy doesn't perform the clicks itself.
@@ -184,6 +160,24 @@ Click each (x, y) coordinate in order on the target site's image. Use your own b
 Capzy solves 25+ captcha types. Full catalog at
 [capzy.ai/solvers](https://capzy.ai/solvers). Each type has its own
 solver repo on [github.com/capzy-ai](https://github.com/capzy-ai).
+
+## The Capzy platform
+
+Capzy is web access infrastructure for modern automation. Beyond captcha solving:
+
+| Product | What it does |
+|---------|--------------|
+| **[Solver API](https://capzy.ai/solvers)** | Solve 25+ captcha types through one HTTP API. |
+| **[Cloud Browser](https://capzy.ai/browser)** | Real remote Chrome over CDP / WebSocket, billed per GB. |
+| **[Fingerprint API](https://capzy.ai/fingerprints)** | Coherent, authentic browser fingerprints on demand. |
+| **[Proxies API](https://capzy.ai/proxies)** | Global proxy egress with simple per-GB pricing. |
+| **[Web Scraper API](https://capzy.ai/web-scraper)** | Fetch, render, bypass anti-bot, and extract in one call. |
+
+One API key and one wallet balance across every product.
+
+## Keywords
+
+`coordinate-click captcha solver`, `coordinate-click captcha captcha solver`, `coordinate-click captcha bypass`, `coordinate-click captcha api`, `solve coordinate-click captcha`, `coordinate-click captcha solving service`, `captcha solver`, `captcha solving api`, `automated captcha solver`, `captcha bypass api`
 
 ## License
 
